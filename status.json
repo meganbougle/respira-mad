@@ -1,0 +1,12 @@
+{
+ "air": {
+  "last_attempt": "2026-12-06T18:01:22",
+  "computed_at": "2026-12-06T18:01:22",
+  "last_error": null
+ },
+ "pollen": {
+  "last_attempt": "2026-12-06T18:02:13",
+  "computed_at": "2026-12-06T18:02:13",
+  "last_error": null
+ }
+}
