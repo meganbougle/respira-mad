@@ -1,0 +1,12 @@
+{
+ "air": {
+  "last_attempt": "2027-01-02T19:01:20",
+  "computed_at": "2027-01-02T19:01:20",
+  "last_error": null
+ },
+ "pollen": {
+  "last_attempt": "2027-01-02T18:02:20",
+  "computed_at": "2027-01-01T06:01:33",
+  "last_error": "KeyError: 'station_code'"
+ }
+}
